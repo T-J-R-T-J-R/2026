@@ -1,0 +1,61 @@
+4. git revert (Safe Undo Method)
+
+Command:
+
+git revert 808ff88
+
+
+What git revert does
+
+Creates a new commit that reverses the changes of the specified commit
+
+Does NOT delete commit history
+
+Safe for shared branches
+
+5. Revert Causing a Conflict
+
+During revert:
+
+CONFLICT (content): Merge conflict in file.txt
+error: could not revert 808ff88
+
+
+Why conflict happened
+
+The same file was modified in later commits
+
+Git cannot automatically decide which changes to keep
+
+6. Conflict Resolution Process
+
+Open conflicted file
+
+vim file.txt
+
+
+Manually resolve conflict
+
+Remove conflict markers (<<<<<<<, =======, >>>>>>>)
+
+Keep the correct content
+
+Stage resolved file
+
+git add file.txt
+
+
+Check status:
+
+git status
+
+
+Git confirms:
+
+(all conflicts fixed: run "git revert --continue")
+
+7. Completing the Revert
+
+Command:
+
+git revert --continue
