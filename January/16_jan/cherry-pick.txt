@@ -1,0 +1,2 @@
+1. if you want to add committed file of dev to master , us it:
+git cherry-pick 41b342

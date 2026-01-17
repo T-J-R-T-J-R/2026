@@ -1,0 +1,3 @@
+git reset soft = staged
+git reset mixed = unstaged
+git reset hard = delete 

@@ -1,0 +1,3 @@
+if want non linear siquence then use : git merge dev
+if want linear siquence then use : git rebase dev => this
+will arrange them accordinng to time of the commitment

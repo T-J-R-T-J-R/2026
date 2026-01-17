@@ -1,0 +1,4 @@
+it is used for unwanted commited files . it works like stack
+use it to :
+git stash A.txt
+git stash pop A.txt {to return this file}
